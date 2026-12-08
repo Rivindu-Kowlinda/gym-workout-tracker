@@ -16,7 +16,7 @@ Open [the local tracker](http://127.0.0.1:5173/). Use the same address and brows
 
 ## Install on iPhone
 
-Open the production URL in iPhone Safari and wait for **Settings → Offline resources cached**. Tap **Share → Add to Home Screen**, enable **Open as Web App** if shown, and tap **Add**. Open Formset from the new icon while connected and confirm the cache status before going offline.
+Open [Formset](https://formset-training.vercel.app/) in iPhone Safari and wait for **Settings → Offline resources cached**. Tap **Share → Add to Home Screen**, enable **Open as Web App** if shown, and tap **Add**. Open Formset from the new icon while connected and confirm the cache status before going offline.
 
 The hosted app has its own browser storage. To carry over an existing journal, export a JSON backup from the original installation and restore it in the hosted app.
 
